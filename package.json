@@ -1,7 +1,7 @@
 {
   "name": "pulse-studio",
   "productName": "PULSE Studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PULSE Studio - local-first electronic music workstation. Your sound. Your frequency.",
   "author": "PULSE Studio",
   "private": true,

@@ -59,7 +59,7 @@ step sequencer); sample BPM and key are typed in, not detected; typed keyboard n
 - Editing audio clips while playing restarts voices with an 8 ms fade.
 - The metronome follows the project tempo from time zero only.
 - Latency is whatever the output device reports. No low-latency claim is made.
-- Unsigned, default Electron icon.
+- Ad-hoc signature only: not signed with a Developer ID and not notarized.
 - `npm audit` reports issues in build tooling only; none in bundled code.
 
 ## Phase 2 measurements
