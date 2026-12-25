@@ -1,0 +1,48 @@
+{
+  "name": "pulse-studio",
+  "productName": "PULSE Studio",
+  "version": "0.1.0",
+  "description": "PULSE Studio - local-first electronic music workstation. Your sound. Your frequency.",
+  "author": "PULSE Studio",
+  "private": true,
+  "type": "module",
+  "main": "dist/desktop/main.cjs",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build && node scripts/build-desktop.mjs",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "bench": "npm run build && PULSE_BENCH=1 playwright test bench",
+    "package": "npm run build && electron-builder --mac --arm64",
+    "package:x64": "npm run build && electron-builder --mac --x64"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "immer": "11.2.14",
+    "lucide-react": "1.91.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "zustand": "5.1.0"
+  }
+}

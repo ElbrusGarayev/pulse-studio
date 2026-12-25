@@ -1,0 +1,19 @@
+appId: com.pulsestudio.app
+productName: PULSE Studio
+directories:
+  output: release
+files:
+  - dist/**
+  - package.json
+asar: true
+npmRebuild: false
+mac:
+  category: public.app-category.music
+  target:
+    - dmg
+  # Ad-hoc signature, no Apple Developer ID. Without a valid signature macOS calls a downloaded
+  # app "damaged" and will not open it at all. For distribution without warnings, add a
+  # Developer ID identity, turn the hardened runtime back on and notarize.
+  identity: "-"
+  hardenedRuntime: false
+  artifactName: PULSE-Studio-${version}-${arch}.${ext}
